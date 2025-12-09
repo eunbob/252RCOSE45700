@@ -1,0 +1,8 @@
+# Mac/Windows 시스템 파일
+.DS_Store
+Thumbs.db
+
+# IDE 설정 (IntelliJ, VS Code) - 프로젝트 전체에 생길 수 있음
+.idea/
+.vscode/
+*.iml
